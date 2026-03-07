@@ -24,13 +24,8 @@ Training entry scripts:
 
 Public dataset links:
 
-1. BCIC-IV-2a: https://www.bbci.de/competition/iv/
-2. MAMEM-SSVEP-II: https://www.mamem.eu/results/datasets/
-3. BCI-ERN: https://www.kaggle.com/competitions/inria-bci-challenge/data
-
-Optional historical data mirror from the original project:
-https://drive.google.com/file/d/1_KBfSNzvxCZ-HwiOASQhlFe8wwsq4vHt/view?usp=sharing
-
+1. MAMEM-SSVEP-II: https://www.mamem.eu/results/datasets/
+2. BCI-ERN: https://www.kaggle.com/competitions/inria-bci-challenge/data
 
 ## Citation
 
