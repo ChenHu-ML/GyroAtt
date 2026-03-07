@@ -1,0 +1,43 @@
+defaults:
+  - override hydra/launcher: joblib
+# config.yaml
+nnet:
+  spd_mode: "LEM" # 默认值
+  power: 0.5
+  activation_power: 0.5
+#nnet:
+#  spd_mode:
+#    - "LEM","AIRM","LCM"
+#  #  - "AIRM"
+#  #  - "LCM"
+#  power:
+#    - 0.25
+#  #  - 0.50
+#  #  - 0.75
+#  activation_power:
+#  #  - 0.25
+#  #  - 0.50
+#    - 0.75
+#  #  - "cosh"
+#  #  - 'tan'
+#  #  - 'asin'
+#  #  - 'inv_series'
+#  #drop_out:
+#  #  - 0
+#
+#  lr:
+#    - 1e-2
+hydra:
+  run:
+    dir: outputs/mamem
+  sweep:
+    dir: outputs/mamem
+    subdir: '.'
+  launcher:
+    #    _target_: hydra_plugins.hydra_joblib_launcher.joblib_launcher.JoblibLauncher
+    n_jobs: 14
+  job_logging:
+    handlers:
+      file:
+        class: logging.FileHandler
+        filename: default.log
