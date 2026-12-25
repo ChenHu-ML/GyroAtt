@@ -14,8 +14,8 @@ def get_all_dataloader(args):
     tempdata = torch.Tensor(train['x_test']).unsqueeze(1)
     templabel = torch.Tensor(train['y_test']).view(-1)
 
-    x_train = tempdata[:240]
-    y_train = templabel[:240]
+    x_train = tempdata[:180]
+    y_train = templabel[:180]
 
     x_valid = tempdata[180:240]
     y_valid = templabel[180:240]
